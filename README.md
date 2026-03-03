@@ -1,4 +1,4 @@
-<h1 align="center">🚗 Euro Luxe Motors</h1>
+<h1 align="center"> Euro Luxe Motors</h1>
 
 <p align="center">
   Luxury Car Showroom Website <br>
@@ -14,7 +14,7 @@
 
 ---
 
-## 🌍 Live Demo
+##  Live Demo
 🔗 https://hamoudihadjer835-debug.github.io/euro-luxe-motors/
 
 ---
@@ -27,7 +27,7 @@ The project focuses on responsive design, structured code organization, and dyna
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 ✔ Responsive Design (Mobile & Desktop)  
 ✔ Dynamic Car Detail Pages  
@@ -38,24 +38,8 @@ The project focuses on responsive design, structured code organization, and dyna
 
 ---
 
-## 📸 Screenshots
 
-### 🏠 Homepage
-![Homepage](assets/screenshots/home.png)
-
----
-
-### 🚘 Car Details
-![Car Details](assets/screenshots/details.png)
-
----
-
-### 📋 Inventory Page
-![Inventory](assets/screenshots/inventory.png)
-
----
-
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |------------|----------|
@@ -63,33 +47,6 @@ The project focuses on responsive design, structured code organization, and dyna
 | CSS3 | Styling |
 | JavaScript | Interactivity |
 
----
-
-## 📂 Project Structure
-
-euro-luxe-motors/
-│
-├── assets/
-│ ├── images/
-  |__ icons/
-│ └── screenshots/
-├── css/
-├── js/
-├── pages/
-├── index.html
-
-
----
-
-
----
-
-
-## ▶️ How to Run Locally
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/hamoudihadjer835-debug/euro-luxe-motors.git
 
 
 
