@@ -1,0 +1,184 @@
+/* ============================================
+   EURO LUXE MOTORS — Car Detail Page Styles
+   ============================================ */
+
+.breadcrumb {
+  padding: 100px 80px 0;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--muted);
+  display: flex; align-items: center; gap: 10px;
+}
+.breadcrumb a { color: var(--gold); transition: opacity 0.3s; }
+.breadcrumb a:hover { opacity: 0.7; }
+.bc-sep { color: var(--surface3); }
+
+.detail-section { padding: 40px 80px 120px; }
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  margin-bottom: 80px;
+  align-items: start;
+}
+
+/* Gallery */
+/* الصورة الرئيسية — كاملة الكادر */
+.main-img {
+  height: 500px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  cursor: zoom-in;
+  transition: border-color 0.3s;
+}
+.main-img:hover { border-color: var(--gold); }
+
+/* ✅ هذا هو الإصلاح الرئيسي للصور الصغيرة */
+.main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* يملأ الكادر بالكامل */
+  object-position: center;
+  display: block;
+  transition: opacity 0.3s ease, transform 0.5s ease;
+}
+.main-img:hover img { transform: scale(1.03); }
+
+/* Thumbnails */
+.thumbs-row {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+.thumb {
+  flex: 1;
+  height: 100px;
+  background: var(--surface);
+  border: 2px solid transparent;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* ✅ يملأ الـ thumbnail بالكامل */
+  object-position: center;
+  display: block;
+  filter: brightness(0.5);
+  transition: filter 0.3s, transform 0.4s;
+}
+.thumb:hover img    { transform: scale(1.08); filter: brightness(0.8); }
+.thumb.active       { border-color: var(--gold); }
+.thumb.active img   { filter: brightness(1); }
+
+.thumb:hover, .thumb.active { border-color: var(--gold); background: var(--surface2); }
+
+/* Info */
+.detail-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 44px; font-weight: 300; line-height: 1.1;
+  margin-bottom: 32px;
+}
+.detail-title em { font-style: italic; color: var(--gold); }
+.price-block { margin-bottom: 36px; padding-bottom: 36px; border-bottom: 1px solid var(--surface3); }
+.detail-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px; font-weight: 300; color: var(--gold);
+}
+.detail-price-note { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+.quick-specs {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 2px; margin-bottom: 36px;
+}
+.qs-item {
+  background: var(--surface);
+  padding: 20px 16px; text-align: center;
+}
+.qs-icon { font-size: 20px; margin-bottom: 8px; }
+.qs-val {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 300; color: var(--gold); line-height: 1;
+}
+.qs-key { font-size: 11px; color: var(--muted); letter-spacing: 2px; margin-top: 4px; }
+
+.detail-actions { display: flex; gap: 4px; margin-bottom: 32px; }
+
+.highlights { display: flex; flex-direction: column; gap: 12px; }
+.highlight-item {
+  font-size: 14px; color: rgba(240,237,232,0.7);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--surface3);
+  letter-spacing: 0.5px;
+}
+
+/* Specs Table */
+.specs-section {
+  padding: 60px 0;
+  border-top: 1px solid var(--border);
+}
+.specs-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px; font-weight: 300;
+  margin-bottom: 40px;
+}
+.specs-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+.specs-group-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 20px;
+}
+.spec-row {
+  display: flex; justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--surface3);
+  font-size: 14px;
+}
+.spec-row span:first-child { color: var(--muted); }
+.spec-row span:last-child { color: var(--text); font-weight: 400; text-align: right; }
+
+/* Finance */
+.finance-section {
+  padding: 60px 0;
+  border-top: 1px solid var(--border);
+}
+.finance-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.fin-field { margin-bottom: 4px; }
+.fin-field label {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 8px;
+}
+.finance-result {
+  background: var(--surface);
+  padding: 48px 40px;
+  border: 1px solid var(--border);
+  text-align: center;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.fin-monthly-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 16px;
+}
+.fin-monthly {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 64px; font-weight: 300; color: var(--gold); line-height: 1;
+}
+.fin-note { font-size: 13px; color: var(--muted); margin-top: 16px; line-height: 1.6; max-width: 260px; }
+
+@media (max-width: 1024px) {
+  .breadcrumb { padding: 80px 24px 0; }
+  .detail-section { padding: 24px 24px 80px; }
+  .detail-grid { grid-template-columns: 1fr; }
+  .specs-grid { grid-template-columns: 1fr; }
+  .finance-grid { grid-template-columns: 1fr; }
+  .quick-specs { grid-template-columns: repeat(2, 1fr); }
+}

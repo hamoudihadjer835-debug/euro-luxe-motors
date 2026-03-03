@@ -1,0 +1,137 @@
+/* ============================================
+   EURO LUXE MOTORS — About Page Styles
+   ============================================ */
+
+.story-section { padding: 100px 80px; }
+.story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.story-text { font-size: 15px; line-height: 1.9; color: var(--muted); margin-bottom: 20px; }
+.story-img {
+  height: 380px; background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 100px; margin-bottom: 4px;
+}
+.story-stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+.story-stat {
+  background: var(--surface2); padding: 32px 24px;
+  border: 1px solid transparent; transition: border-color 0.3s;
+}
+.story-stat:hover { border-color: var(--border); }
+.story-stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 44px; font-weight: 300; color: var(--gold); line-height: 1;
+}
+.story-stat-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--muted); margin-top: 6px;
+}
+
+.values-section {
+  padding: 100px 80px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+.values-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 2px; margin-top: 60px;
+}
+.value-card {
+  background: var(--surface2); padding: 48px 32px;
+  border: 1px solid transparent; transition: border-color 0.3s, transform 0.3s;
+}
+.value-card:hover { border-color: var(--border); transform: translateY(-4px); }
+.value-icon { font-size: 32px; margin-bottom: 20px; }
+.value-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px; font-weight: 400; margin-bottom: 12px;
+}
+.value-desc { font-size: 14px; line-height: 1.8; color: var(--muted); }
+
+.team-section { padding: 100px 80px; }
+.team-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 2px; margin-top: 60px;
+}
+.team-card {
+  background: var(--surface); padding: 40px 32px;
+  text-align: center;
+  border: 1px solid transparent; transition: border-color 0.3s;
+}
+.team-card:hover { border-color: var(--border); }
+.team-avatar {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px; color: var(--black); font-weight: 600;
+  margin: 0 auto 20px;
+}
+.team-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; margin-bottom: 6px;
+}
+.team-role {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 16px;
+}
+.team-bio { font-size: 13px; line-height: 1.7; color: var(--muted); }
+
+.cta-banner {
+  padding: 100px 80px;
+  background:
+    radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 70%),
+    var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+.cta-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(36px, 4vw, 56px); font-weight: 300; margin-bottom: 16px;
+}
+.cta-title em { font-style: italic; color: var(--gold); }
+.cta-sub { font-size: 16px; color: var(--muted); margin-bottom: 40px; }
+
+@media (max-width: 1024px) {
+  .story-section, .values-section, .team-section, .cta-banner { padding: 60px 24px; }
+  .story-grid { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+  .team-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .values-grid, .team-grid { grid-template-columns: 1fr; }
+}
+/* ---- أيقونات SVG في What Sets Us Apart ---- */
+.value-icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 20px;
+}
+.value-icon svg {
+  width: 100%;
+  height: 100%;
+  color: var(--gold);
+  stroke: var(--gold);
+}
+
+/* ---- صورة الـ Showroom ---- */
+.story-img {
+  height: 380px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+.story-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* تملأ الكادر بالكامل */
+  object-position: center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.story-img:hover img {
+  transform: scale(1.04);   /* تأثير zoom خفيف عند hover */
+}

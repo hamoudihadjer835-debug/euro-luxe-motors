@@ -1,0 +1,109 @@
+/* ============================================
+   EURO LUXE MOTORS — Inventory Page Styles
+   ============================================ */
+
+.search-bar-section {
+  background: var(--surface);
+  padding: 40px 80px;
+  border-bottom: 1px solid var(--border);
+}
+.search-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto;
+  gap: 2px;
+}
+.search-field {
+  background: var(--surface2);
+  padding: 18px 24px;
+  border: 1px solid transparent;
+  transition: border-color 0.3s;
+}
+.search-field:focus-within { border-color: var(--gold); }
+.search-field label {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px; letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold); margin-bottom: 8px;
+}
+.search-field select {
+  background: transparent; border: none; outline: none;
+  color: var(--text);
+  font-family: 'Barlow', sans-serif; font-size: 15px;
+  width: 100%;
+}
+.search-field select option { background: var(--surface2); }
+.search-btn {
+  background: var(--gold); color: var(--black);
+  border: none; padding: 0 40px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12px; letter-spacing: 3px; text-transform: uppercase;
+  font-weight: 600; transition: background 0.3s;
+}
+.search-btn:hover { background: var(--gold-light); }
+
+.inventory-section { padding: 60px 80px 120px; }
+.inventory-header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 40px;
+}
+.results-count {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--muted);
+}
+.results-count span { color: var(--gold); font-size: 16px; }
+.view-toggle { display: flex; gap: 4px; }
+.view-btn {
+  width: 40px; height: 40px;
+  background: var(--surface2); border: 1px solid var(--surface3);
+  color: var(--muted); font-size: 18px;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.3s;
+}
+.view-btn.active, .view-btn:hover {
+  background: var(--gold); color: var(--black); border-color: var(--gold);
+}
+.inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  transition: all 0.4s;
+}
+.inventory-grid.list-view {
+  grid-template-columns: 1fr;
+}
+.inventory-grid.list-view .car-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+}
+.inventory-grid.list-view .car-img-wrap { height: 240px; }
+
+@media (max-width: 1024px) {
+  .search-bar-section { padding: 30px 24px; }
+  .search-bar { grid-template-columns: 1fr 1fr; }
+  .search-btn { grid-column: span 2; padding: 16px; }
+  .inventory-section { padding: 40px 24px 80px; }
+  .inventory-grid { grid-template-columns: 1fr; }
+  .inventory-grid.list-view .car-card { grid-template-columns: 1fr; }
+}
+/* ✅ إصلاح الصور في الـ inventory */
+.car-img-wrap {
+  height: 260px;          /* ارتفاع ثابت لكل الكروت */
+  overflow: hidden;
+  position: relative;
+  background: var(--surface2);
+}
+
+.car-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* يملأ الكادر بالكامل بدون تشويه */
+  object-position: center; /* يمركز الصورة */
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.car-card:hover .car-img-wrap img {
+  transform: scale(1.06);  /* zoom خفيف عند hover */
+}

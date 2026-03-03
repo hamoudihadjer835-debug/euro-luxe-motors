@@ -1,0 +1,203 @@
+/* ============================================
+   EURO LUXE MOTORS — Services Page Styles
+   ============================================ */
+
+.services-section { padding: 100px 80px; }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.service-card {
+  background: var(--surface);
+  padding: 48px 36px;
+  border: 1px solid transparent;
+  transition: border-color 0.3s, transform 0.3s;
+  position: relative;
+}
+.service-card:hover { border-color: var(--border); transform: translateY(-4px); }
+.service-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 64px; font-weight: 300;
+  color: rgba(201,168,76,0.12); line-height: 1;
+  position: absolute; top: 24px; right: 24px;
+}
+
+/* أيقونة SVG */
+.service-icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 24px;
+}
+.service-icon svg {
+  width: 100%;
+  height: 100%;
+  stroke: var(--gold);
+}
+
+.service-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 400; margin-bottom: 16px;
+}
+.service-desc { font-size: 14px; line-height: 1.8; color: var(--muted); margin-bottom: 24px; }
+.service-list {
+  list-style: none; display: flex; flex-direction: column; gap: 10px;
+  margin-bottom: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--surface3);
+}
+.service-list li {
+  font-size: 13px; color: rgba(240,237,232,0.6);
+  padding-left: 16px; position: relative;
+}
+.service-list li::before {
+  content: '—';
+  position: absolute; left: 0;
+  color: var(--gold); font-size: 10px;
+}
+.service-link {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold);
+  transition: opacity 0.3s;
+  display: inline-block;
+}
+.service-link:hover { opacity: 0.7; }
+
+/* Process */
+.process-section {
+  padding: 100px 80px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+.process-step {
+  background: var(--surface2);
+  padding: 48px 36px;
+  position: relative;
+  transition: background 0.3s;
+}
+.process-step:hover { background: var(--surface3); }
+.process-step:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  right: -16px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold); font-size: 22px; z-index: 2;
+}
+.step-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 64px; font-weight: 300;
+  color: rgba(201,168,76,0.15);
+  line-height: 1; margin-bottom: 20px;
+}
+.step-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; margin-bottom: 12px;
+}
+.step-desc { font-size: 13px; line-height: 1.8; color: var(--muted); }
+
+/* CTA */
+.cta-banner {
+  padding: 100px 80px;
+  background:
+    radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 70%),
+    var(--surface2);
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+.cta-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(36px,4vw,56px); font-weight: 300; margin-bottom: 16px;
+}
+.cta-title em { font-style: italic; color: var(--gold); }
+.cta-sub { font-size: 16px; color: var(--muted); margin-bottom: 40px; }
+
+/* ============================================
+   Modal
+   ============================================ */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 8000;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.modal-overlay.open { opacity: 1; pointer-events: all; }
+
+.service-modal {
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -48%) scale(0.96);
+  width: 90%; max-width: 600px;
+  max-height: 85vh; overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 56px 48px;
+  z-index: 9000;
+  opacity: 0; pointer-events: none;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.service-modal.open {
+  opacity: 1; pointer-events: all;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.modal-close {
+  position: absolute; top: 20px; right: 24px;
+  font-size: 20px; color: var(--muted);
+  background: none; border: none;
+  cursor: pointer; transition: color 0.3s; line-height: 1;
+}
+.modal-close:hover { color: var(--gold); }
+
+.service-modal .modal-icon {
+  width: 44px; height: 44px; margin-bottom: 20px;
+}
+.service-modal .modal-icon svg {
+  width: 100%; height: 100%; stroke: var(--gold);
+}
+
+.modal-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 10px;
+}
+.modal-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px; font-weight: 300; line-height: 1.1; margin-bottom: 20px;
+}
+.modal-title em { font-style: italic; color: var(--gold); }
+.modal-desc {
+  font-size: 14px; line-height: 1.8; color: var(--muted);
+  margin-bottom: 32px; padding-bottom: 32px;
+  border-bottom: 1px solid var(--surface3);
+}
+.modal-steps { display: flex; flex-direction: column; gap: 16px; margin-bottom: 36px; }
+.modal-step { display: flex; align-items: flex-start; gap: 20px; }
+.modal-step span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px; font-weight: 300;
+  color: rgba(201,168,76,0.25); line-height: 1; min-width: 40px;
+}
+.modal-step p { font-size: 14px; line-height: 1.7; color: rgba(240,237,232,0.7); padding-top: 4px; }
+.modal-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.modal-actions .btn-primary,
+.modal-actions .btn-outline { flex: 1; text-align: center; min-width: 140px; }
+
+@media (max-width: 1024px) {
+  .services-section, .process-section, .cta-banner { padding: 60px 24px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr 1fr; }
+  .process-step::after { display: none; }
+}
+@media (max-width: 640px) {
+  .process-steps { grid-template-columns: 1fr; }
+  .service-modal { padding: 40px 24px; }
+  .modal-title { font-size: 30px; }
+  .modal-actions { flex-direction: column; }
+}

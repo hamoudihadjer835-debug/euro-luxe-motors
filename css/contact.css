@@ -1,0 +1,89 @@
+/* ============================================
+   EURO LUXE MOTORS — Contact Page Styles
+   ============================================ */
+
+.contact-section { padding: 100px 80px; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; }
+
+.contact-items { display: flex; flex-direction: column; }
+.contact-item {
+  display: flex; gap: 20px; align-items: flex-start;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--surface3);
+}
+.contact-icon { font-size: 22px; min-width: 36px; color: var(--gold); }
+.contact-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 6px;
+}
+.contact-val { font-size: 15px; color: var(--text); line-height: 1.6; }
+.contact-val a { color: var(--text); transition: color 0.3s; }
+.contact-val a:hover { color: var(--gold); }
+
+/* Form */
+.form-label {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 8px;
+}
+.form-group { margin-bottom: 4px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-bottom: 0; }
+.form-error { font-size: 12px; color: #e74c3c; display: block; margin-top: 4px; min-height: 16px; }
+.submit-btn { width: 100%; text-align: center; padding: 18px; margin-top: 4px; border: none; }
+.form-note { font-size: 12px; color: var(--muted); text-align: center; margin-top: 16px; line-height: 1.6; }
+
+/* Success state */
+.form-success {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 60px 40px;
+  text-align: center;
+}
+.success-icon { font-size: 48px; margin-bottom: 20px; }
+.success-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px; font-weight: 300; margin-bottom: 12px;
+}
+.success-text { font-size: 15px; color: var(--muted); line-height: 1.8; }
+
+/* Map */
+.map-section {
+  height: 420px;
+  background: var(--surface2);
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid var(--border);
+}
+.map-overlay {
+  position: absolute; inset: 0;
+  background:
+    repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(201,168,76,0.03) 40px, rgba(201,168,76,0.03) 41px),
+    repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(201,168,76,0.03) 40px, rgba(201,168,76,0.03) 41px);
+}
+.map-pin {
+  font-size: 64px;
+  filter: drop-shadow(0 0 24px rgba(201,168,76,0.5));
+  animation: float 3s ease-in-out infinite;
+  z-index: 1;
+}
+.map-info {
+  position: absolute; left: 80px; top: 50%; transform: translateY(-50%);
+  background: var(--surface);
+  padding: 36px 40px;
+  border: 1px solid var(--border);
+  z-index: 2; max-width: 280px;
+}
+.map-info-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; margin-bottom: 16px;
+}
+.map-info p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+@media (max-width: 1024px) {
+  .contact-section { padding: 60px 24px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .map-info { left: 24px; right: 24px; }
+}
